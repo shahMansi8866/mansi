@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Rudra ❤️</title>
+  <style>
+    /* reset & base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Georgia', 'Times New Roman', serif;
+      background: linear-gradient(145deg, #2b1a2e 0%, #4a2c3b 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    /* HOME PAGE CARD */
+    .home-card {
+      max-width: 700px;
+      width: 100%;
+      background: rgba(255, 245, 235, 0.95);
+      backdrop-filter: blur(8px);
+      border-radius: 70px 70px 40px 40px;
+      box-shadow: 0 30px 45px rgba(110, 20, 50, 0.5),
+                  0 0 0 8px #ffd9d9,
+                  0 0 0 16px #d48c9c;
+      padding: 3rem 2.5rem;
+      text-align: center;
+      border: 6px double #b3445c;
+      transition: 0.3s;
+    }
+
+    h1 {
+      font-size: 4.5rem;
+      font-family: 'Brush Script MT', cursive, 'Georgia';
+      background: linear-gradient(45deg, #a12f4a, #cc5a7a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.5rem;
+      text-shadow: 4px 4px 0 #ffe2e9;
+    }
+
+    .sub-header {
+      font-size: 2rem;
+      color: #632a3c;
+      margin-bottom: 3rem;
+      border-bottom: 4px dashed #ffa5b9;
+      padding-bottom: 1rem;
+      display: inline-block;
+    }
+
+    .husband-name {
+      background: #b3445c;
+      color: white;
+      font-size: 2.8rem;
+      font-weight: bold;
+      padding: 1rem 2.5rem;
+      border-radius: 60px;
+      display: inline-block;
+      margin: 1.5rem 0;
+      border: 6px solid #ffc2cd;
+      box-shadow: 0 15px 0 #6b2e3f;
+      font-family: 'Trebuchet MS', sans-serif;
+    }
+
+    .love-letter-btn {
+      background: #ffbbc5;
+      border: 8px solid #a1344b;
+      font-size: 3.2rem;
+      font-weight: bold;
+      padding: 1.8rem 3rem;
+      border-radius: 100px;
+      color: #4f1c2c;
+      box-shadow: 0 20px 0 #902d45, 0 10px 30px rgba(255, 80, 120, 0.6);
+      cursor: pointer;
+      transition: 0.08s linear;
+      margin: 2rem 0 1.5rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 20px;
+      border: 6px solid white;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+    }
+
+    .love-letter-btn:active {
+      transform: translateY(15px);
+      box-shadow: 0 5px 0 #902d45;
+    }
+
+    .btn-emoji {
+      font-size: 4rem;
+      filter: drop-shadow(2px 4px 0 #b3445c);
+    }
+
+    .fun-note {
+      font-size: 1.8rem;
+      color: #a1344b;
+      background: #fff0f5;
+      padding: 1rem 2rem;
+      border-radius: 60px;
+      border: 4px dotted #ff7b9c;
+      margin-top: 2rem;
+    }
+
+    /* ---------- LETTER PAGE (hidden until clicked) ---------- */
+    .letter-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(20, 10, 15, 0.7);
+      backdrop-filter: blur(8px);
+      display: none;  /* hidden by default */
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 20px;
+    }
+
+    .letter-paper {
+      max-width: 800px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: #fef9e7;  /* old paper */
+      background-image: 
+        linear-gradient(#f3e9d2 1px, transparent 1px),
+        linear-gradient(90deg, #f3e9d2 1px, transparent 1px);
+      background-size: 40px 40px;
+      border: 20px solid #d9b382;
+      border-radius: 40px 40px 20px 20px;
+      box-shadow: 0 40px 60px rgba(0,0,0,0.6), 0 0 0 20px #e3c9a0;
+      padding: 3.5rem 3rem;
+      position: relative;
+      font-family: 'Georgia', 'Brush Script MT', cursive;
+      transform: rotate(0.5deg);
+      transition: 0.3s;
+    }
+
+    /* folded corner effect */
+    .letter-paper::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      border-width: 0 50px 50px 0;
+      border-style: solid;
+      border-color: #d9b382 #fef9e7 #fef9e7 #d9b382;
+      box-shadow: -4px 4px 8px rgba(0,0,0,0.2);
+    }
+
+    /* envelope seal */
+    .letter-paper::after {
+      content: "💌";
+      position: absolute;
+      top: 25px;
+      right: 25px;
+      font-size: 3.5rem;
+      opacity: 0.7;
+      transform: rotate(15deg);
+      filter: drop-shadow(2px 4px 4px #a1522e);
+    }
+
+    .letter-content {
+      font-size: 2rem;
+      line-height: 2.8rem;
+      color: #3e2a1f;
+      text-align: left;
+      white-space: pre-line;
+      font-family: 'Georgia', 'Times New Roman', serif;
+      padding: 20px;
+      background: rgba(255, 250, 240, 0.7);
+      border-radius: 30px;
+      box-shadow: inset 0 0 30px #f1dbc0;
+    }
+
+    .letter-content p {
+      margin-bottom: 2rem;
+      text-indent: 3rem;
+    }
+
+    .letter-content .signature {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 3.5rem;
+      text-align: right;
+      margin-top: 3rem;
+      border-top: 2px dashed #b46a4a;
+      padding-top: 2rem;
+      text-indent: 0;
+      color: #a1344b;
+    }
+
+    .close-letter {
+      position: absolute;
+      bottom: -25px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #b3445c;
+      color: white;
+      font-size: 2rem;
+      padding: 1rem 3rem;
+      border-radius: 60px;
+      border: 6px solid #ffc2cd;
+      cursor: pointer;
+      box-shadow: 0 12px 0 #63203a;
+      transition: 0.08s;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .close-letter:active {
+      transform: translateX(-50%) translateY(8px);
+      box-shadow: 0 4px 0 #63203a;
+    }
+
+    /* responsive */
+    @media (max-width: 600px) {
+      h1 { font-size: 3rem; }
+      .husband-name { font-size: 2rem; }
+      .love-letter-btn { font-size: 2.5rem; }
+      .letter-paper { padding: 2rem 1.5rem; }
+      .letter-content { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HOME PAGE (visible by default) -->
+  <div class="home-card">
+    <h1>💘 Happy Valentine's 💘</h1>
+    <div class="sub-header">for the one & only</div>
+    <div class="husband-name">
+      🤵‍♂️ baby mannu  🤵‍♂️
+    </div>
+
+    <!-- BIG LOVE LETTER BUTTON (opens letter page) -->
+    <div class="love-letter-btn" id="openLetterBtn">
+      <span class="btn-emoji">💌</span>
+      LOVE LETTER
+      <span class="btn-emoji">💋</span>
+    </div>
+
+    <div class="fun-note">
+      ✨ click to open a secret letter from me ✨
+      <br>
+      <span style="font-size:2rem;">( it's old‑fashioned & romantic )</span>
+    </div>
+
+    <div style="margin-top: 2rem; font-size: 2rem; color: #7a3e4f;">
+      🧦💕🧦
+    </div>
+  </div>
+
+  <!-- LETTER PAGE (hidden initially) - appears as overlay -->
+  <div class="letter-overlay" id="letterOverlay">
+    <div class="letter-paper">
+      <!-- the actual letter content (handwritten style) -->
+      <div class="letter-content" id="letterText">
+        <p>My dearest Rudra,</p>
+        <p>From the moment you walked into my life, everything became brighter, funnier, and full of mismatched . You're not just my husband — you're my favorite human, my partner baby , and the only  person I want to annoy forever.</p>
+        <p>I love you betuuu atlu badhu my baby  , my sweety , my bachu k, kuchhu pucchuuuuuuu uuuuhhmaaaaaaaaaaa , and the way you make even ordinary days feel special. With you, life is a beautiful, chaotic adventure.</p>
+        <p>On this Valentine's Day, I just want you to know: you are loved, mine alwasy mine koy no nahi yaad rakhje . Thank you for being you — my Rudra, my everything.</p>
+        <p>Forever yours,]
+            till death  tane me kidhuj tu maut ave to eej kau maut ne mane tari godi ma ave ne hu tane joti hovu tu mane jove che pyaar aa rakje je nibhave che tu <br>  pyaaar a rakje jee dil ma rakhe che 
+            <br> 
+            tu mane jove che pyaar aa rakje je nibhave che tu <br>
+            pyaaar a rakje jee dil ma rakhe che..............  <br>
+
+            baby i love you in every form and every way, and i can't wait to spend forever with you....... 
+        </p>
+        <div class="signature">💋 your love 💋
+         Mansi Rudra Arora 
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      // Get elements
+      const openBtn = document.getElementById('openLetterBtn');
+      const overlay = document.getElementById('letterOverlay');
+      const closeBtn = document.getElementById('closeLetterBtn');
+
+      // Open letter page (show overlay)
+      openBtn.addEventListener('click', function() {
+        overlay.style.display = 'flex';
+        // Optional: add a little animation by forcing reflow
+        document.body.style.overflow = 'hidden'; // prevent background scroll
+      });
+
+      // Close letter page (hide overlay)
+      closeBtn.addEventListener('click', function() {
+        overlay.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      });
+
+      // Optional: click outside the paper to close (but we'll only use the close button for clarity)
+      overlay.addEventListener('click', function(e) {
+        if (e.target === overlay) {
+          overlay.style.display = 'none';
+          document.body.style.overflow = 'auto';
+        }
+      });
+
+      // Escape key to close
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && overlay.style.display === 'flex') {
+          overlay.style.display = 'none';
+          document.body.style.overflow = 'auto';
+        }
+      });
+    })();
+  </script>
+
+  <!-- add a little flourish: a floating heart or two (optional) -->
+  <div style="position:fixed; bottom:20px; right:20px; font-size:2.5rem; opacity:0.3; pointer-events:none;">💌</div>
+  <div style="position:fixed; top:20px; left:20px; font-size:3rem; opacity:0.3; pointer-events:none;">💘</div>
+</body>
+</html>

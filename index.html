@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WELCOME 2 RUDRALAND !! 😂💘</title>
+  <style>
+    /* CRINGE-CORE 90s STYLE – MAXIMUM SILLINESS */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #f3c5ff; /* wild violet */
+      font-family: 'Comic Sans MS', 'Chalkboard', 'Comic Neue', cursive, sans-serif;
+      cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="30" viewBox="0 0 24 30"><text font-family="Comic Sans MS" font-size="22" fill="%23ff1493">💋</text></svg>'), auto;
+      min-height: 100vh;
+      display: flex;
+ align-items: center;
+ justify-content: center;
+      padding: 20px;
+      background-image: repeating-linear-gradient(45deg, #ffd5e5 0px, #ffd5e5 20px, #fbaac3 20px, #fbaac3 40px);
+    }
+    /* MARQUEE MADNESS */
+    marquee {
+      font-size: 2.2rem;
+      font-weight: bold;
+      color: #ff1e4d;
+      background: #ffffb3;
+      padding: 12px;
+      border: 8px ridge #ff00aa;
+      text-shadow: 3px 3px 0 #ffffff;
+      margin-bottom: 25px;
+    }
+    /* MAIN CONTAINER – LIKE A GEO CITIES PAGE */
+    .rudra-world {
+      max-width: 1000px;
+      width: 100%;
+      background: #ffffd4;
+      border: 12px outset #ff6699;
+      box-shadow: 20px 20px 0 #993366, 0 0 0 6px #f0f;
+      padding: 25px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+    /* visitor counter */
+    .counter {
+      background: #000;
+      color: #0f0;
+      font-family: 'Courier New', monospace;
+      font-size: 2.3rem;
+      padding: 10px 20px;
+      border: 5px groove #lime;
+      text-align: center;
+      border: 6px ridge #999;
+      align-self: flex-start;
+    }
+    /* rainbow heading */
+    .rainbow-text {
+      font-size: 4rem;
+      font-weight: 900;
+      background: linear-gradient(to right, red,orange,yellow,green,blue,indigo,violet);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 6px 6px 0 #c0c0c0;
+      filter: drop-shadow(0 0 10px magenta);
+      line-height: 1.1;
+    }
+    /* table layout – pure 90s */
+    .layout-table {
+      display: table;
+      width: 100%;
+      border-spacing: 20px;
+    }
+    .table-row {
+      display: table-row;
+    }
+    .left-cell {
+      display: table-cell;
+      width: 35%;
+      background: #c0ffee;
+      border: 8px ridge #ff44aa;
+      padding: 15px;
+      vertical-align: top;
+    }
+    .right-cell {
+      display: table-cell;
+      background: #ffface;
+      border: 8px ridge #44aaff;
+      padding: 15px;
+      vertical-align: top;
+    }
+    /* under construction GIF style */
+    .under-construction {
+      background: #ffff00;
+      border: 12px solid #ff0000;
+      padding: 10px;
+      text-align: center;
+      font-size: 2.5rem;
+      transform: rotate(-2deg);
+    }
+    /* image style */
+    .sexy-img {
+      border: 10px ridge #ff33cc;
+      background: white;
+      padding: 5px;
+      max-width: 100%;
+    }
+    /* blink */
+    .blink {
+      animation: blinker 1s step-start infinite;
+      font-size: 2rem;
+      background: black;
+      color: white;
+      padding: 5px 15px;
+    }
+    @keyframes blinker {
+      50% { opacity: 0; }
+    }
+    /* text box for message */
+    .guestbook {
+      background: #e0e0ff;
+      border: 8px double #a52a2a;
+      padding: 20px;
+      font-size: 1.8rem;
+    }
+    textarea {
+      width: 100%;
+      font-size: 2rem;
+      font-family: 'Comic Sans MS', cursive;
+      padding: 15px;
+      background: #ffffcc;
+      border: 6px solid #ff00ff;
+      margin-top: 10px;
+    }
+    /* buttons */
+    .big-button {
+      background: #ffb6c1;
+      border: 8px outset #dc143c;
+      font-size: 2.2rem;
+      font-weight: bold;
+      padding: 20px 25px;
+      cursor: pointer;
+      color: #200;
+      text-transform: uppercase;
+      box-shadow: 10px 10px 0 #4b0082;
+      transition: 0.03s;
+    }
+    .big-button:active {
+      border: 8px inset #dc143c;
+      box-shadow: 2px 2px 0 #4b0082;
+      transform: translate(5px, 5px);
+    }
+    /* heart bullet */
+    .heart-list {
+      list-style-type: none;
+    }
+    .heart-list li::before {
+      content: "💋";
+      margin-right: 12px;
+      font-size: 2rem;
+    }
+    /* hit counter */
+    .hit-counter {
+      background: #222;
+      color: #0f0;
+      font-size: 3rem;
+      padding: 0 20px;
+      border-radius: 0;
+      font-family: 'Courier New';
+      display: inline-block;
+    }
+    /* additional silliness */
+    .sock {
+      font-size: 4rem;
+      display: inline-block;
+      animation: wobble 0.8s infinite;
+    }
+    @keyframes wobble {
+      0% { transform: rotate(0deg); }
+      30% { transform: rotate(15deg); }
+      70% { transform: rotate(-10deg); }
+      100% { transform: rotate(0deg); }
+    }
+    /* responsive fudge */
+    @media (max-width: 700px) {
+      .left-cell, .right-cell { display: block; width: 100%; }
+      .rainbow-text { font-size: 2.8rem; }
+    }
+
+    /* LOVE COUPONS SECTION - FUN & PLAYFUL */
+.coupons {
+  background: linear-gradient(135deg, #fff9e6, #ffe6f0);
+  border: 8px double #ff4d6d;
+  border-radius: 50px 50px 30px 30px;
+  padding: 30px 25px;
+  margin: 40px 0 20px;
+  box-shadow: 0 20px 0 #b23b5c, 0 0 0 6px #ffffff;
+  position: relative;
+  text-align: center;
+  font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+  transform: rotate(0.5deg);
+}
+
+/* decorative staple effect */
+.coupons::before {
+  content: "📌📌";
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  font-size: 2.5rem;
+  transform: rotate(-15deg);
+  filter: drop-shadow(2px 4px 0 #8b5a2b);
+}
+
+.coupons::after {
+  content: "📌📌";
+  position: absolute;
+  top: -15px;
+  right: 20px;
+  font-size: 2.5rem;
+  transform: rotate(15deg);
+  filter: drop-shadow(2px 4px 0 #8b5a2b);
+}
+
+.coupons h3 {
+  font-size: 2.8rem;
+  font-weight: 900;
+  background: white;
+  display: inline-block;
+  padding: 15px 35px;
+  border-radius: 60px;
+  border: 6px solid #ff3b6f;
+  box-shadow: 0 10px 0 #b23b5c, inset 0 -3px 0 #ffe2e9;
+  margin-top: -10px;
+  margin-bottom: 30px;
+  font-family: 'Fredoka One', 'Comic Neue', cursive;
+  color: #d63447;
+  text-shadow: 3px 3px 0 #ffe2e9;
+  transform: rotate(-2deg);
+}
+
+/* coupon grid layout */
+.coupons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.coupons > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  width: 100%;
+}
+
+/* individual coupon styling */
+.coupon {
+  background: #fef7e9;
+  border: 6px dashed #ff7b9c;
+  border-radius: 40px 20px 40px 20px;
+  padding: 25px 30px;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #a1344b;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 15px 0 #c95c7a, 0 0 0 5px white;
+  flex: 0 1 auto;
+  min-width: 240px;
+  text-align: center;
+  position: relative;
+  background: linear-gradient(145deg, #fff5e6, #ffe0f0);
+  transform: rotate(var(--rot, 0deg));
+  backdrop-filter: blur(2px);
+  font-family: 'Comic Neue', cursive;
+  letter-spacing: 1px;
+}
+
+/* individual rotation for each coupon (quirky look) */
+.coupon:nth-child(1) { --rot: -2deg; background: #ffe9df; }
+.coupon:nth-child(2) { --rot: 3deg; background: #e6f0ff; }
+.coupon:nth-child(3) { --rot: -1deg; background: #e8ffe8; }
+.coupon:nth-child(4) { --rot: 2deg; background: #ffe1f0; }
+
+/* perforated edge effect */
+.coupon::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  border: 2px dotted #ffb6c1;
+  border-radius: 30px 15px 30px 15px;
+  pointer-events: none;
+}
+
+.coupon::after {
+  content: "🎟️";
+  position: absolute;
+  bottom: -15px;
+  right: -10px;
+  font-size: 2.8rem;
+  transform: rotate(15deg);
+  filter: drop-shadow(2px 4px 0 #ff6f91);
+}
+
+/* hover effect - lift up */
+.coupon:hover {
+  transform: translateY(-8px) rotate(var(--rot)) scale(1.02);
+  box-shadow: 0 20px 0 #b23b5c, 0 0 0 6px #ffccd5;
+  background: #fff0fa;
+  border-color: #ff4d6d;
+}
+
+/* clicked (redeemed) effect */
+.coupon.redeemed {
+  opacity: 0.7;
+  filter: grayscale(30%);
+  transform: rotate(calc(var(--rot) + 2deg)) scale(0.98);
+  box-shadow: 0 5px 0 #7a4c5e, 0 0 0 4px #dddddd;
+  cursor: not-allowed;
+  border-style: solid;
+  background: #e0e0e0;
+  text-decoration: line-through 3px #ff0000;
+}
+
+.coupon.redeemed::after {
+  content: "✅ REDEEMED ✅";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #ffd966;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 1.4rem;
+  border: 3px solid black;
+  color: black;
+  white-space: nowrap;
+}
+
+/* add little emoji decorations */
+.coupon .emoji-deco {
+  font-size: 2rem;
+  margin-right: 10px;
+  filter: drop-shadow(2px 2px 0 #ffb6c1);
+}
+
+/* responsive */
+@media (max-width: 700px) {
+  .coupons h3 {
+    font-size: 2rem;
+    padding: 10px 20px;
+  }
+  
+  .coupon {
+    font-size: 1.8rem;
+    padding: 20px 15px;
+    min-width: 180px;
+  }
+  
+  .coupons::before, .coupons::after {
+    font-size: 1.8rem;
+  }
+}
+
+/* redeem animation */
+@keyframes redeemPop {
+  0% { transform: scale(1) rotate(var(--rot)); }
+  50% { transform: scale(1.2) rotate(0deg); }
+  100% { transform: scale(0.98) rotate(2deg); }
+}
+
+.coupon.redeeming {
+  animation: redeemPop 0.3s ease;
+}
+
+/* extra sparkle effect on hover */
+.coupon:hover {
+  box-shadow: 0 20px 0 #b23b5c, 0 0 0 6px #ffccd5, 0 0 20px #ff8da1;
+}
+
+/* ticket stub tear effect */
+.coupon {
+  background-image: repeating-linear-gradient(45deg, transparent, transparent 8px, rgba(255, 200, 220, 0.2) 8px, rgba(255, 200, 220, 0.2) 16px);
+}
+  </style>
+</head>
+<body>
+  <div class="rudra-world">
+
+    <!-- MARQUEE + visitor nonsense -->
+    <marquee behavior="alternate" scrollamount="12">⚡⚡ WELCOME TO RUDRALAND!!! FOR RUDRA ONLY!! 💘💘 HUSBAND ZONE ⚡⚡</marquee>
+    
+    <!-- header with name -->
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <div class="counter">VISITORS: <span id="visitorCount">2,487</span></div>
+      <div class="hit-counter">💾 56K</div>
+    </div>
+    
+    <div class="rainbow-text" style="font-size:5rem; text-align:center;">💘 RUDRA'S 💘<br> FUNNY VALENTINE</div>
+    
+    <!-- UNDER CONSTRUCTION sign but make it love -->
+    <div class="under-construction">
+      <span style="font-size:3rem;">🚧</span> UNDER (HEART) CONSTRUCTION <span style="font-size:3rem;">🚧</span>
+    </div>
+
+    <!-- main table layout two cells -->
+    <div class="layout-table">
+      <div class="table-row">
+        <!-- left cell: jokes + rude stuff -->
+        <div class="left-cell">
+          <div style="background:black; color:#ff0; padding:10px; font-size:2.5rem; text-align:center;">🔥 RUDE-RA CORNER 🔥</div>
+          
+          <div style="margin: 20px 0; background:#fff3c9; border:6px dotted #f67; padding:15px;">
+            <p style="font-size:2.2rem;" id="jokeDisplay">Why Rudra always smiling? because he’s my husband! 🤣</p>
+            <p style="font-size:3rem;" id="jokeEmoji">😜💕</p>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:15px;">
+            <button class="big-button" id="dadJokeBtn">😹  dad-mode</button>
+            <button class="big-button" id="loveJokeBtn">😘  roast mode</button>
+            <button class="big-button" id="rudeJokeBtn">🤪  sweety mode</button>
+          </div>
+          
+          <!-- sock thing -->
+          <div style="margin-top:30px; background:#c9f0ff; border:8px ridge magenta; padding:20px;">
+            <span class="sock">🧦</span> <span style="font-size:2.2rem;">RUDRA SOCK DETECTOR</span> <span class="sock">🧦</span>
+            <p style="font-size:1.8rem;">socks left around: <meter value="0.9" max="1" style="width:80%; height:40px;"></meter> 100%</p>
+          </div>
+        </div>
+
+        <!-- right cell: GALLERY + LETTER + YOUR WORDS -->
+        <div class="right-cell">
+          <div style="background:#ffb3b3; padding:10px; border:10px ridge #c71585; margin-bottom:20px;">
+            <span style="font-size:3rem;">💋</span> <span style="font-size:2.5rem;">LIPKISS GALLERY & LETTER</span> <span style="font-size:3rem;">💋</span>
+          </div>
+
+          <!-- letter gallery container (initially shows preview, replaced on click) -->
+          <div id="letterMainArea">
+            <!-- preview content (hidden after reveal) -->
+            <div id="galleryPreview" style="background:#ffffcc; border:8px ridge #ff1493; padding:20px; text-align:center;">
+              <div style="font-size:5rem;">💌👀💌</div>
+              <p style="font-size:2.2rem; font-weight:bold;">👇 CLICK THE SECRET LETTER BUTTON 👇</p>
+              <p style="font-size:1.8rem;">( own message )</p>
+              <button class="big-button" id="triggerLetterBtn" style="font-size:2rem; padding:15px;">💌 REVEAL SECRET LETTER 💌</button>
+            </div>
+            <!-- dynamic letter content (hidden initially) -->
+            <div id="dynamicLetter" style="display:none;"></div>
+          </div>
+
+          <!-- guestbook / personal words (old skool) -->
+          <div class="guestbook" style="margin-top:30px;">
+            <span style="font-size:2.5rem;">📝 this is from Mansi Rudra arora   , <br>  sweetheart happy valentine dayyy baby , <br>  i love you my world  which you complete it <br> 
+            betu aak aaj kahis ki tum mere liye sab kuch ho , <br>  aur main tumhare liye sab kuch hoon , <br>  i love you more than anything in this world , <br>  you are my sunshine , my moonlight and all my stars baby 🌟
+            <br> baby kye pan hoy tell me i will improve it yk aaj su thyu i dont want to loose you betu <br> i want to be with you forever and ever , <br>  you are my valentine today and always 💘💘💘
+            betu hu nathi khova manghti tane tu badhu chu maru maraparents pachi pan mane khova nahi dekhva manghta , <br>  i want to be with you forever and ever , <br>   i love you moreeeeeeeeeeeeeeeee and infinite 🌟 
+            <br>  baby i am alwas with you kye pan kari manayesu sath na chodto tu hu tuti jyes i am you baby hene you told me <br> bus a baby ne life time sambhal je my love sweety , darling  <br > happppppppppyyyyyyyyyyyyyyyyyyy valentiiiiineeeeeeee dayyyyyyyyyyyy my sexy husband sachuuu tu bahu samju chu betu bahuj i loveeeeeeeeee youuuuuuuuuuuuu sweatheart 
+                       </span>
+            <textarea id="personalWords" rows="4" placeholder="Write your own sexy, silly message... ex: Rudra, i love u more than pizza with extra cheese 💋">Rudra, my hubby, my everything – you make my heart go boom boom! Can't wait to kiss u 1000 times 💋💋</textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+    
+
+
+
+
+<div class="fortune-teller">
+  <h3>🔮 RUDRAAAA'S LOVE FORTUNE 🔮</h3>
+  <div class="crystal-ball" onclick="tellFortune()">
+    <div id="fortuneText">Ask me about your love life...</div>
+    <div class="ball-glow"></div>
+  </div>
+  <p>Click the crystal ball for your fortune!</p>
+</div>
+
+<style>
+.fortune-teller {
+  background: #2a1b3d;
+  border: 8px solid #9b59b6;
+  border-radius: 60px;
+  padding: 30px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 20px 0 #4a235a, inset 0 0 50px #c39bd3;
+}
+
+.crystal-ball {
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle at 30% 30%, #f0e6ff, #8e44ad);
+  border-radius: 50%;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 0 10px #f8bbd0, 0 0 50px #ffb6c1;
+  animation: float 6s ease-in-out infinite;
+}
+
+#fortuneText {
+  font-size: 1.8rem;
+  padding: 20px;
+  color: #fff9c4;
+  text-shadow: 0 0 10px magenta;
+  z-index: 2;
+}
+
+.ball-glow {
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+  animation: rotate 10s linear infinite;
+}
+</style>
+
+<script>
+const fortunes = [
+  "🔮 You will get unlimited kisses tonight!",
+  "🔮 Rudra will cook dinner... maybe 😂",
+  "🔮 sexyyy body you will show to me",
+  "🔮 A romantic movie night in your future",
+  "🔮 Someone loves you more than pizza!",
+  "🔮 Expect a surprise hug in 3...2...1...",
+  "🔮 The stars say: see in her eyes !",
+  "🔮 i love you betuuuuu "
+];
+
+function tellFortune() {
+  const random = Math.floor(Math.random() * fortunes.length);
+  document.getElementById('fortuneText').innerHTML = fortunes[random];
+  
+  // Add sparkle effect
+  createSparkles();
+}
+
+function createSparkles() {
+  for(let i=0; i<20; i++) {
+    setTimeout(() => {
+      // Simple sparkle effect
+    }, i*50);
+  }
+}
+</script>
+<!-- LOVE COUPONS SECTION -->
+<div class="coupons">
+  <h3>🎟️ RUDRAAAA'S LOVE COUPONS 🎟️</h3>
+  <div>
+    <div class="coupon" onclick="redeem('massage')">
+      <span class="emoji-deco">💆‍♀️</span> Free Massage
+    </div>
+    <div class="coupon" onclick="redeem('cook')">
+      <span class="emoji-deco">🍳</span> Breakfast in Bed
+    </div>
+    <div class="coupon" onclick="redeem('movie')">
+      <span class="emoji-deco">🎬</span> Movie Night - You Choose
+    </div>
+  </div>
+  <p style="font-size:1.4rem; margin-top:20px; color:#a1344b;">✨ Click to redeem! (unlimited times because I love you) ✨</p>
+</div>
+
+
+
+
+    <!-- love meter as a progress bar 90s style -->
+    <div style="background:#d3d3f6; border:10px ridge #800080; padding:25px; margin-top:10px;">
+      <div style="font-size:2.8rem; display:flex; justify-content:space-between;">
+        <span>🔥 SPICY METER</span>
+        <span id="lovePercentDisplay">88%</span>
+      </div>
+      <div style="background:black; height:50px; border:6px solid white; margin:20px 0;">
+        <div id="loveMeterFill" style="width:88%; height:100%; background: repeating-linear-gradient(45deg, #ff1e56, #ff1e56 20px, #ffb6c1 20px, #ffb6c1 40px);"></div>
+      </div>
+      <button class="big-button" id="meterBtn" style="font-size:2rem;">📈 PUMP UP LOVE (+2%)</button>
+    </div>
+     <div> <button onclick="window.open('revel2.html', '_blank')" class="big-button">Click me for a surprise!</button></div>
+
+    <!-- footer with hit counter again -->
+    <div style="display:flex; justify-content:center; gap:30px; background:#000; color:#0f0; padding:15px; font-size:2.5rem; border:6px outset #f0f;">
+      <span>my valentine </span>
+      <span> <img src="data:image/gif;base64,R0lGODlhEAAQAPABAAAAAP///yH5BAEAAAEALAAAAAAQABAAAAM3SLrc/jCKSQgDokkCkiFgIiIs67qvK8uyLd8Qnu88z/eC7/8CBwwKh8Si8YhMKpfMpvMJjUqn1KoAADs=" alt="construction"> </span>
+      <span>BEST VIEWED IN up down all side </span>
+    </div>
+
+  </div>
+ 
+
+  <script>
+
+    // Add this to your existing JavaScript
+function redeem(couponType) {
+  const couponElement = event.currentTarget;
+  
+  // Prevent multiple redemptions
+  if (couponElement.classList.contains('redeemed')) {
+    alert('🎟️ Oops! This coupon already redeemed! (Just kidding, Rudra can redeem it again 😘)');
+    couponElement.classList.remove('redeemed');
+    couponElement.classList.add('redeeming');
+    setTimeout(() => couponElement.classList.remove('redeeming'), 300);
+    return;
+  }
+  
+  // Add redeeming animation
+  couponElement.classList.add('redeeming');
+  
+  // Show different messages based on coupon
+  setTimeout(() => {
+    let message = '';
+    switch(couponType) {
+      case 'massage':
+        message = '💆‍♀️ Rudra redeemed a FREE MASSAGE! Get ready for some relaxation! 💆‍♂️';
+        break;
+      case 'cook':
+        message = '🍳 BREAKFAST IN BED coming right up! Hope you like burnt toast with love! 🍞💕';
+        break;
+      case 'movie':
+        message = '🎬 MOVIE NIGHT! You choose, but NO scary movies (unless you hold me) 🍿😱';
+        break;
+      default:
+        message = '🎟️ Coupon redeemed with love! 💘';
+    }
+    
+    alert(message);
+    
+    // Mark as redeemed
+    couponElement.classList.add('redeemed');
+    couponElement.classList.remove('redeeming');
+    
+    // Optional: Update a counter or log
+    console.log(`🎟️ ${couponType} coupon redeemed by Rudra at ${new Date().toLocaleString()}`);
+    
+    // Optional: Add confetti effect (if you want to be extra fancy)
+    if (typeof confetti === 'function') {
+      confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 0.6 }
+      });
+    }
+  }, 150);
+}
+
+// Optional: Add keyboard easter egg - type "RUDRA" to get all coupons
+let keyBuffer = '';
+document.addEventListener('keydown', (e) => {
+  keyBuffer += e.key.toUpperCase();
+  if (keyBuffer.includes('RUDRA')) {
+    alert('🎉 SECRET CODE ACTIVATED! ALL COUPONS ARE NOW UNLIMITED! 🎉');
+    document.querySelectorAll('.coupon').forEach(coupon => {
+      coupon.classList.remove('redeemed');
+    });
+    keyBuffer = '';
+  }
+  if (keyBuffer.length > 10) keyBuffer = keyBuffer.slice(-10);
+});
+    (function() {
+      // joke data
+      const dadJokes = [
+        { joke: "Rudra, are you a magician? because whenever I look at you, everyone else disappears! (and my patience 😂)", emoji: "🪄✨🙈" },
+        { joke: "I love you more than pizza… and that’s really serious. Especially pepperoni.", emoji: "🍕❤️🍕" },
+        { joke: "Rudra, you’re the reason I smile… and also the reason I can’t have nice quiet mornings 😜", emoji: "😼☕💥" },
+        { joke: "If you were a vegetable, you’d be a ‘cute-cumber’! … okay that was bad.", emoji: "🥒😬❤️" }
+      ];
+      const loveRoasts = [
+        { joke: "You’re like a software update. Every time I see you, I think 'not now, but later'… just kidding, I love you 😂", emoji: "💻⏳😘" },
+        { joke: "Rudra, you’re the king of my heart… but you also leave socks everywhere. King of socks? 🧦👑", emoji: "🧦🤴❤️" },
+        { joke: "I love you even when you snore like a warthog. true love, baby.", emoji: "🐗💤😴" },
+        { joke: "Roses are red, violets are blue, I’m bad at poems, here’s a funny face 🤪", emoji: "🌹🤷‍♂️😂" }
+      ];
+      const rudeRaJokes = [
+        { joke: "Rudra’s so handsome, he makes the mirror blush. then he winks at himself. (we’ve all seen it 😎)", emoji: "🪞😏🔥" },
+        { joke: "Rudra once tried to cook for me. The smoke alarm fell in love with his ‘burnt toast aroma’ 💨", emoji: "🍞🔥🚒" },
+        { joke: "Why is Rudra like a cloud? Because when he disappears, it’s a beautiful day … BAZINGA ☁️😆", emoji: "🌞😜☁️" },
+        { joke: "Rudra’s dance moves are so funky, even the cat hides. we love you, clumsy bear 🕺🐈", emoji: "🐻🕺🐾" }
+      ];
+
+      // DOM
+      const jokeDisplay = document.getElementById('jokeDisplay');
+      const jokeEmoji = document.getElementById('jokeEmoji');
+      const dadBtn = document.getElementById('dadJokeBtn');
+      const loveBtn = document.getElementById('loveJokeBtn');
+      const rudeBtn = document.getElementById('rudeJokeBtn');
+      const triggerLetterBtn = document.getElementById('triggerLetterBtn');
+      const galleryPreview = document.getElementById('galleryPreview');
+      const dynamicLetter = document.getElementById('dynamicLetter');
+      const meterFill = document.getElementById('loveMeterFill');
+      const lovePercentDisplay = document.getElementById('lovePercentDisplay');
+      const meterBtn = document.getElementById('meterBtn');
+
+      let love = 88;
+
+      function setJoke(obj) {
+        jokeDisplay.innerText = obj.joke;
+        jokeEmoji.innerText = obj.emoji;
+      }
+
+      // joke listeners
+      dadBtn.addEventListener('click', () => setJoke(dadJokes[Math.floor(Math.random() * dadJokes.length)]));
+      loveBtn.addEventListener('click', () => setJoke(loveRoasts[Math.floor(Math.random() * loveRoasts.length)]));
+      rudeBtn.addEventListener('click', () => setJoke(rudeRaJokes[Math.floor(Math.random() * rudeRaJokes.length)]));
+
+      // reveal letter
+      triggerLetterBtn.addEventListener('click', () => {
+        // hide preview, show dynamic letter
+        galleryPreview.style.display = 'none';
+        dynamicLetter.style.display = 'block';
+
+        // build the sexy gallery with images & lipkiss
+        let html = `
+          <div style="background:#ffdee0; border:6px ridge #ff33aa; padding:20px;">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
+              <div style="background:white; border:6px solid black; padding:10px; text-align:center;">
+                <svg width="130" height="130" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#ffb7c5" stroke="black" stroke-width="4"/><text x="28" y="70" font-size="60" fill="black" font-family="Comic Sans MS">💋</text></svg>
+                <p style="font-size:1.8rem;">"your lips drive me wild"</p>
+              </div>
+              <div style="background:white; border:6px solid black; padding:10px; text-align:center;">
+                <svg width="130" height="130" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#ffd9e8" stroke="black" stroke-width="4"/><text x="15" y="70" font-size="60" fill="black">🌅💋</text></svg>
+                <p style="font-size:1.8rem;">"kiss you till sunrise"</p>
+              </div>
+              <div style="background:white; border:6px solid black; padding:10px; text-align:center;">
+                <svg width="130" height="130" viewBox="0 0 100 100"><path fill="#f9acbc" d="M50 15 Q75 5 90 25 Q100 45 80 70 Q65 90 50 95 Q35 90 20 70 Q0 45 10 25 Q25 5 50 15" stroke="black" stroke-width="4"/><text x="30" y="70" font-size="50">🔥</text></svg>
+                <p style="font-size:1.8rem;">"rudra's wonderland"</p>
+              </div>
+              <div style="background:white; border:6px solid black; padding:10px; text-align:center;">
+                <svg width="130" height="130" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#ffb0c3" stroke="black" stroke-width="6"/><text x="25" y="70" font-size="55" fill="black">💋</text></svg>
+                <p style="font-size:1.8rem;">💋 MY LIPKISS FOR U 💋</p>
+              </div>
+            </div>
+          </div>
+        `;
+
+        // also add personal box (but we already have one below, but we can duplicate for fun? No, keep extra
+        html += `
+          <div style="margin-top:25px; background:#ffe6f0; border:8px dashed #ff00aa; padding:20px;">
+            <span style="font-size:2.2rem;">💌 EXTRA LOVE NOTE (TYPE BELOW) 💌</span>
+            <textarea style="width:100%; font-size:2rem; margin-top:10px;" rows="3">Rudra, you're my favorite weirdo. kiss kiss! 💋</textarea>
+          </div>
+        `;
+
+        dynamicLetter.innerHTML = html;
+      });
+
+      // meter
+      meterBtn.addEventListener('click', () => {
+        if (love < 100) love = Math.min(love + 2, 100);
+        else love = 97;
+        meterFill.style.width = love + '%';
+        lovePercentDisplay.innerText = love + '%';
+      });
+
+      // visitor counter increment (fake)
+      let count = 2487;
+      setInterval(() => {
+        count += Math.floor(Math.random() * 3);
+        document.getElementById('visitorCount').innerText = count.toLocaleString();
+      }, 8000);
+    })();
+  </script>
+</body>
+</html>
